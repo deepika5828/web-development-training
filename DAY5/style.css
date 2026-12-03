@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
 
 * {
@@ -53,4 +54,73 @@ body {
 
 .container input:checked ~ .ac {
   height: 150px;
+=======
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+*{
+    margin: o;
+    padding: 0;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-image: linear-gradient(to right bottom, #845EC2, #B39CD0, #FBEAFF, #83f6e3);
+    background-size: 200% 300%;
+    animation: animatebg 2s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@keyframes animatebg{
+    0%{
+        background-position: 0%;
+    }
+    50%{
+        background-position: 100%;
+    }
+    100%{
+        background-position: 0%;
+    }
+}
+.card{
+    width: 540px;
+    height: 200px;
+    border-radius: 10px;
+    
+    font-size: 25px;
+  
+    font-weight: 700;
+    background-clip: text;
+    -webkit-background-clip: text;
+    text-align: center;
+    line-height: 200px;
+    
+    
+}
+.txt{
+    font-family: system-ui, -apple-'Segoe UI';
+    color: transparent;
+    background: radial-gradient(circle, rgb(235, 140, 179) 27%, rgb(202, 159, 185) 35%, rgb(70, 152, 245) 100%);
+    font-size: 50px;
+    font-weight: 700;
+    background-clip: text;
+    -webkit-background-clip: text;
+    background-size: 200% 200%;
+    animation: joes 2s ease infinite;
+
+}
+
+@keyframes colour {
+    0%{
+        background-position: 0%;
+    }
+    50%{
+        background-position: 100%;
+    }
+    100%{
+        background-position: 0%;
+    }
+>>>>>>> 2057a76 (Added DAY4, DAY5 and DAY6 tasks)
 }

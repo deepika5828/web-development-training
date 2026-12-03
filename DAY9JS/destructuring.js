@@ -73,3 +73,4 @@ console.log(fruits.join(" "));
 let fruit = ["Apple", "Banana", "Mango", "Orange"];
 
 console.log(fruit.indexOf("Banana"));
+

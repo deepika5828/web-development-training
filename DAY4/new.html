@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>coloumn</title>
     <style>
+       :root{
+            --bgcolor: aqua;
+            --color: blue;
+        }
         div{
             border: 3px solid black;
             padding: 10px;
@@ -14,10 +18,19 @@
             column-rule-style: dashed;
             column-rule-width: 5px;
             column-gap: 15px;
-            text-align: justify;
+            text-align: justify;  
+        }
 
+        p{
+        height:40vmax;
+        width:40vmin;
+        background-color: var(--bgcolor);
+        color:var(--color);
+        } 
 
-            
+        #txt:focus{
+            outline: none;
+            border: 3px solid black;
         }
     </style>
 </head>
@@ -25,4 +38,12 @@
     <h1>Coloumn in CSS
     </h1>
     <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit earum et atque reiciendis eius, tenetur sint vero? At libero veniam magni corrupti. Pariatur architecto itaque earum et, ipsum ratione? Quis, eligendi illo. Exercitationem reprehenderit officiis sequi, perspiciatis aliquam, voluptatum dolorum necessitatibus beatae illum eum id neque explicabo odio fuga ea reiciendis dolores facilis numquam. In accusamus repellendus dolorum animi nostrum, veniam sint. Iure ratione, delectus repudiandae autem laborum distinctio eveniet? Provident accusantium laboriosam et suscipit, quas commodi deleniti impedit quidem autem non perspiciatis saepe ex obcaecati odit, eligendi labore quaerat blanditiis repellat! Quos ducimus sed iure eaque sit accusantium in animi ab esse, maiores repellendus sapiente, alias ea laudantium mollitia harum aut at nobis est provident sequi consequuntur blanditiis molestias voluptatum! Quibusdam temporibus blanditiis nobis esse aut, fugit accusamus eos ullam consequuntur dolor optio vero, placeat modi impedit enim perspiciatis velit iusto quae quos dignissimos illum. Dolores neque iusto eaque porro magni vero accusantium corporis praesentium, aliquam aliquid a cum vel quod aut quo! Amet minima a nihil commodi ipsam, soluta vitae suscipit aspernatur quasi cumque corporis voluptas, facilis consectetur perspiciatis accusamus iste beatae? Ad, beatae quidem eligendi consequuntur incidunt sequi culpa odio voluptatum praesentium corporis exercitationem iusto ducimus vero?</div>
+
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eius, autem aliquam quia culpa explicabo non enim numquam, cupiditate unde tenetur, est ipsum recusandae fuga nobis. Nam id magnam, voluptatum recusandae ipsum magni, odit laboriosam, corrupti nihil ex atque dicta et ratione vero praesentium fugit. Eveniet, praesentium a! Incidunt saepe doloremque, culpa deleniti sint recusandae nemo commodi quis accusantium rerum id cum dolorum beatae quas tenetur facilis enim ab officia fugiat impedit sapiente? Dolore eius quibusdam, et dolores explicabo ratione consectetur sunt harum ab nostrum beatae, sit odio at qui! Aliquid possimus vel quia sed, veniam tenetur esse aperiam vitae accusantium ex repellat ipsa, quidem dolores, inventore expedita consequuntur! Architecto repellendus unde cupiditate ex ab laborum! Necessitatibus, earum totam ut ea ad voluptatem eius amet neque eligendi officiis. Magnam aliquid rem culpa dolorum dolorem temporibus nisi. Inventore vero unde veritatis reiciendis repellendus harum esse assumenda ipsam ea excepturi consequuntur mollitia perspiciatis sapiente fuga exercitationem expedita itaque nesciunt, illum alias perferendis nulla soluta odit eligendi. Numquam pariatur deleniti saepe rem alias quas animi, nihil voluptate dignissimos totam fugiat necessitatibus error asperiores facilis sequi repellendus minus, eveniet est? Voluptate mollitia assumenda accusamus, quam sint earum molestias tenetur rerum beatae facilis dolorem asperiores doloribus!</p>
+
+    <hr>
+    <span>:focus</span>
+<input type="text" id="txt">
+</body>
 </html>
+
