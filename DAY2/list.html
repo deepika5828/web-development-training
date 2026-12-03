@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Properties</title>
+    <style>
+        ul li{
+            list-style-type: none;
+            list-style-type: disc;
+            list-style-type: decimal;
+            list-style-type: decimal-leading-zero;
+            list-style-type: upper-alpha;
+            list-style-type: lower-alpha;
+            list-style-type: upper-roman;
+            list-style-type: lower-roman;
+            list-style-position: inside;
+            list-style-position: outside;
+        }
+        ul li ::before{
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello team</h1>
+    <ul>
+        <li>Home</li>
+        <li>Product</li>
+        <li>Download</li>
+    </ul>
+</body>
+</html>
