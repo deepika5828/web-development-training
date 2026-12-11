@@ -1,0 +1,56 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+    margin-top: 100px; 
+    
+}
+h2{
+    text-align: center;
+    padding-bottom: 10px;
+    color: rgb(129, 129, 253);
+
+}
+#form-validate{
+border: 1px solid gainsboro;
+width: 30vw;
+height: 60vh;
+min-width: 300px;
+box-shadow: 2px 2px 5px rgb(92, 90, 90);
+margin: auto;
+display: grid;
+padding: 20px;
+}
+#form-validate .form-group{
+    display: flex; /*row manner */
+    flex-direction: column;
+}
+#form-validate .form-group label{
+    font-size: 20px;
+    color: rgb(125, 125, 245);
+    margin-bottom: 5px;
+}
+
+#form-validate .form-group input{
+    height: 30px; 
+    border: none;
+    outline: none;
+    border-bottom: 1px solid rgb(182, 182, 182);
+    font-size: 18px;
+    padding: 5px;
+}
+#form-validate .form-group span{
+    color: rgb(238, 96, 96);
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+#form-validate button{
+    height: 35px;
+    background-color: rgb(125, 125, 245);
+    color: white;
+    border-radius: 5px;
+    font-size: 20px;
+}
